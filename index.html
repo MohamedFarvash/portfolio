@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S Mohamed Farvash | Portfolio</title>
+  <meta name="description" content="Portfolio of S Mohamed Farvash, full stack developer and Computer Science Engineering student.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#home" class="logo">Farvash<span>.</span></a>
+      <nav id="menu" class="menu" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#resume">Resume</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="themeBtn" class="icon-btn" aria-label="Switch theme">◐</button>
+      <button id="burger" class="icon-btn burger" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Hello, I am</p>
+          <h1>S Mohamed Farvash</h1>
+          <p class="role">I am a <span id="typed"></span><span class="caret">|</span></p>
+          <p class="lead">I build complete applications, from the web pages people see to the Java and Python code and databases behind them. Open to internships and project work.</p>
+          <div class="btns">
+            <a href="#projects" class="btn primary">View my work</a>
+            <a href="#contact" class="btn ghost">Contact me</a>
+            <!-- Put your resume PDF next to index.html and name it resume.pdf -->
+            <a href="resume.pdf" class="btn ghost" download>Download CV</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="photo-frame">
+            <span class="initials">SMF</span>
+            <!-- Add your photo as photo.jpg in the same folder -->
+            <img src="photo.jpg" alt="Portrait of S Mohamed Farvash" onerror="this.style.display='none'">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="wrap">
+        <h2 class="title">About me</h2>
+        <div class="about-grid">
+          <p>I am a full stack developer and Computer Science Engineering student (Section B) who enjoys turning ideas into working software. I work with HTML and CSS on the front end, Python and Java on the back end, and C and C++ for core programming. My mini projects, a Blood Donor Network and an Online Voting System, taught me how to design databases, handle logins and roles, and structure code so it stays readable.</p>
+          <ul class="facts">
+            <li><b>Name</b> S Mohamed Farvash</li>
+            <li><b>Study</b> B.E. Computer Science Engineering</li>
+            <li><b>Role</b> Full Stack Developer</li>
+            <li><b>Languages</b> HTML, CSS, Python, Java, C, C++</li>
+            <li><b>Email</b> mohamedfarvash@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section alt">
+      <div class="wrap">
+        <h2 class="title">Skills</h2>
+        <div class="skills">
+          <!-- data-level is the percentage. Change the numbers to match your honest level -->
+          <div class="skill"><div class="skill-top"><span>HTML</span><span>85%</span></div><div class="bar"><i data-level="85"></i></div></div>
+          <div class="skill"><div class="skill-top"><span>CSS</span><span>80%</span></div><div class="bar"><i data-level="80"></i></div></div>
+          <div class="skill"><div class="skill-top"><span>Python</span><span>80%</span></div><div class="bar"><i data-level="80"></i></div></div>
+          <div class="skill"><div class="skill-top"><span>Java</span><span>80%</span></div><div class="bar"><i data-level="80"></i></div></div>
+          <div class="skill"><div class="skill-top"><span>C</span><span>75%</span></div><div class="bar"><i data-level="75"></i></div></div>
+          <div class="skill"><div class="skill-top"><span>C++</span><span>75%</span></div><div class="bar"><i data-level="75"></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESUME ============ -->
+    <section id="resume" class="section">
+      <div class="wrap">
+        <h2 class="title">Experience &amp; Education</h2>
+        <div class="two-col">
+          <div>
+            <h3 class="sub">Experience</h3>
+            <ul class="timeline">
+              <li>
+                <span class="date">2026</span>
+                <h4>Hackathon participant</h4>
+                <p>Built a working model from a given problem statement within the event time limit.</p>
+              </li>
+              <li>
+                <span class="date">2026</span>
+                <h4>Java mini projects</h4>
+                <p>Designed and built two database-backed Java applications for the Java Programming course.</p>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="sub">Education</h3>
+            <ul class="timeline">
+              <li>
+                <span class="date">Present</span>
+                <h4>B.E. Computer Science Engineering</h4>
+                <p>SRM TRP Engineering College, Section B.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="section alt">
+      <div class="wrap">
+        <h2 class="title">Services</h2>
+        <div class="cards">
+          <article class="card"><h3>Full stack web apps</h3><p>Responsive front ends connected to a working back end and database.</p></article>
+          <article class="card"><h3>Java and Python development</h3><p>Back-end logic, login and roles, and database-driven applications.</p></article>
+          <article class="card"><h3>C and C++ programming</h3><p>Efficient programs, data structures and problem solving.</p></article>
+          <article class="card"><h3>Website design</h3><p>Clean, mobile-friendly sites built with HTML and CSS.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <h2 class="title">Projects</h2>
+        <div class="cards projects">
+          <article class="project">
+            <div class="thumb">Blood Donor Network</div>
+            <div class="p-body">
+              <h3>Blood Donor Network</h3>
+              <p>Java and database application to register donors, raise blood requests and search donors by blood group and city.</p>
+              <p class="tags"><span>Java</span><span>SQL</span><span>JDBC</span></p>
+              <a href="https://github.com/MohamedFarvash" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+          </article>
+          <article class="project">
+            <div class="thumb">Online Voting System</div>
+            <div class="p-body">
+              <h3>Online Voting System</h3>
+              <p>Voting application with login and separate roles, so voters and administrators see only what they should.</p>
+              <p class="tags"><span>Java</span><span>Login</span><span>Roles</span></p>
+              <a href="https://github.com/MohamedFarvash" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+          </article>
+          <article class="project">
+            <div class="thumb">This portfolio</div>
+            <div class="p-body">
+              <h3>Personal portfolio</h3>
+              <p>Responsive site with a dark mode and a contact form that saves messages to Google Sheets.</p>
+              <p class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></p>
+              <a href="https://github.com/MohamedFarvash" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section alt">
+      <div class="wrap">
+        <h2 class="title">Contact</h2>
+        <div class="two-col">
+          <div class="contact-info">
+            <p>Have a project, internship or question? Send a message and I will reply soon.</p>
+            <ul>
+              <li><b>Email</b> <a href="mailto:mohamedfarvash@gmail.com">mohamedfarvash@gmail.com</a></li>
+              <li><b>Phone</b> <a href="tel:+917094008929">+91 7094008929</a></li>
+              <li><b>GitHub</b> <a href="https://github.com/MohamedFarvash" target="_blank" rel="noopener">github.com/MohamedFarvash</a></li>
+              <li><b>LinkedIn</b> <a href="https://www.linkedin.com/in/mohamed-farvash-s-49bb47376/" target="_blank" rel="noopener">linkedin.com/in/mohamed-farvash-s-49bb47376</a></li>
+            </ul>
+          </div>
+          <form id="contactForm" class="form" novalidate>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required autocomplete="name">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required autocomplete="email">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <button class="btn primary" type="submit" id="sendBtn">Send message</button>
+            <p id="formMsg" class="form-msg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> S Mohamed Farvash. Built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
